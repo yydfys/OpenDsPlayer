@@ -1,0 +1,8 @@
+# 上游删文件归档清单
+上游: hjdhnx/OpenDsPlayer
+我的仓库: yydfys/OpenDsPlayer (master)
+时间: 2026-12-01 11:34:05 CST
+上游 head: da90cc9fbf8454512252ef33fc31115336042b02
+被删文件数: 1
+---
+docs/plugin/DRPY3-PLUGIN-DESIGN.md
